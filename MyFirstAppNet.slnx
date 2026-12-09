@@ -2,7 +2,9 @@
   <Project Path="Demo1/Demo1.csproj" />
   <Project Path="Demo2/Demo2.csproj" />
   <Project Path="Demo3/Demo3.csproj" />
+  <Project Path="Demo4/Demo4.csproj" />
   <Project Path="Exo1/Exo1.csproj" />
   <Project Path="Exo2/Exo2.csproj" />
   <Project Path="Exo3/Exo3.csproj" />
+  <Project Path="Exo4/Exo4.csproj" />
 </Solution>
